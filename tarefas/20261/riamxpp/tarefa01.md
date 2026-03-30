@@ -35,3 +35,7 @@ __Javascript__
   * **Commit** - É possível escrever mensagens de commit diretamente na caixa de entrada e finalizar o commit com o botão "Commit".
   * **Remote(Push/Pull)** - A ferramenta facilita a sicronização com repositórios remotos, permitindo enviar (```push```) e baixar (```pull```) alterações com um clique.
   * **Branches** - Na barra de status, canto inferior esquerdo, é possível alternar entre branches, criar novas branches ou mesclá-los. 
+
+**Como criar um CRUD com Django e React**
+ * [Django](https://youtu.be/GGBzMpIAgz4)
+ * [React](https://www.youtube.com/watch?v=FqbgZ3lwGnM)
