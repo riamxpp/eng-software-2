@@ -39,3 +39,9 @@ __Javascript__
 **Como criar um CRUD com Django e React**
  * [Django](https://youtu.be/GGBzMpIAgz4)
  * [React](https://www.youtube.com/watch?v=FqbgZ3lwGnM)
+
+ * Branches (ramificações) são linhas de desenvolvimento independentes dentro de um repositório Git, permitindo que os desenvolvedores trabalhem em novos recursos ou correções de bugs de forma isolada do código principal (geralmente a branch main ou master). 
+ * Um Pull Request (PR) é uma proposta formal para mesclar as alterações feitas em uma branch secundária de volta à branch principal, iniciando um processo de revisão e discussão pela equipe.
+
+**Versionamento Semâtico**
+ * O Versionamento Semântico (SemVer) é um conjunto de regras que padroniza a numeração de versões de software no formato X.Y.Z (Maior.Menor.Correção) para evitar conflitos de dependência. Nele, a versão Maior é alterada em mudanças incompatíveis que quebram o código anterior; a Menor é incrementada ao adicionar novas funcionalidades que mantêm a compatibilidade; e a de Correção é usada apenas para ajustes de bugs, garantindo clareza sobre o impacto de cada atualização para quem utiliza o software.
